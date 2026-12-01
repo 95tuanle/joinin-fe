@@ -46,10 +46,10 @@ export default function Page() {
     if (!parsedDates.success) {
       setStartAndEndDateErrors({
         startAt:
-          parsedDates.error.errors.find((e) => e.path[0] === 'startAt')
+          parsedDates.error.issues.find((e) => e.path[0] === 'startAt')
             ?.message || '',
         endAt:
-          parsedDates.error.errors.find((e) => e.path[0] === 'endAt')
+          parsedDates.error.issues.find((e) => e.path[0] === 'endAt')
             ?.message || '',
       });
       return;
@@ -78,7 +78,7 @@ export default function Page() {
                   name="title"
                   type="text"
                   placeholder="Enter a title"
-                  className="peer block w-full rounded-md border border-gray-200 py-2 pl-10 text-sm outline-2 placeholder:text-gray-500"
+                  className="peer block w-full rounded-md border border-gray-200 py-2 pl-10 text-sm [outline-width:2px] placeholder:text-gray-500"
                   aria-describedby="title-error"
                 />
               </div>
@@ -108,7 +108,7 @@ export default function Page() {
                   name="description"
                   type="text"
                   placeholder="Enter a description"
-                  className="peer block w-full rounded-md border border-gray-200 py-2 pl-10 text-sm outline-2 placeholder:text-gray-500"
+                  className="peer block w-full rounded-md border border-gray-200 py-2 pl-10 text-sm [outline-width:2px] placeholder:text-gray-500"
                   aria-describedby="description-error"
                 />
               </div>
@@ -138,7 +138,7 @@ export default function Page() {
                   name="location"
                   type="text"
                   placeholder="Enter a location"
-                  className="peer block w-full rounded-md border border-gray-200 py-2 pl-10 text-sm outline-2 placeholder:text-gray-500"
+                  className="peer block w-full rounded-md border border-gray-200 py-2 pl-10 text-sm [outline-width:2px] placeholder:text-gray-500"
                   aria-describedby="location-error"
                 />
               </div>
@@ -164,7 +164,7 @@ export default function Page() {
                   id="startAt"
                   name="startAt"
                   type="datetime-local"
-                  className="peer block w-full rounded-md border border-gray-200 py-2 pl-10 text-sm outline-2 placeholder:text-gray-500"
+                  className="peer block w-full rounded-md border border-gray-200 py-2 pl-10 text-sm [outline-width:2px] placeholder:text-gray-500"
                   aria-describedby="startAt-error"
                   onChange={handleOnChange}
                 />
@@ -196,7 +196,7 @@ export default function Page() {
                   id="endAt"
                   name="endAt"
                   type="datetime-local"
-                  className="peer block w-full rounded-md border border-gray-200 py-2 pl-10 text-sm outline-2 placeholder:text-gray-500"
+                  className="peer block w-full rounded-md border border-gray-200 py-2 pl-10 text-sm [outline-width:2px] placeholder:text-gray-500"
                   aria-describedby="endAt-error"
                   onChange={handleOnChange}
                 />
@@ -246,7 +246,7 @@ function CreateEventButton() {
   const { pending } = useFormStatus();
   return (
     <button
-      className="flex h-10 items-center rounded-lg bg-blue-500 px-4 text-sm font-medium text-white transition-colors hover:bg-blue-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 active:bg-blue-600 aria-disabled:cursor-not-allowed aria-disabled:opacity-50"
+      className="flex h-10 items-center rounded-lg bg-blue-500 px-4 text-sm font-medium text-white transition-colors hover:bg-blue-400 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-500 active:bg-blue-600 aria-disabled:cursor-not-allowed aria-disabled:opacity-50"
       aria-disabled={pending}
       type="submit"
     >
