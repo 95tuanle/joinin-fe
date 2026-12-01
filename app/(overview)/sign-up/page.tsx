@@ -21,7 +21,7 @@ export default function Page() {
                 </label>
                 <div className="relative">
                   <input
-                    className="peer block w-full rounded-md border border-gray-200 py-[9px] pl-10 text-sm outline-2 placeholder:text-gray-500"
+                    className="peer block w-full rounded-md border border-gray-200 py-[9px] pl-10 text-sm [outline-width:2px] placeholder:text-gray-500"
                     id="firstName"
                     type="text"
                     name="firstName"
@@ -49,7 +49,7 @@ export default function Page() {
                 </label>
                 <div className="relative">
                   <input
-                    className="peer block w-full rounded-md border border-gray-200 py-[9px] pl-10 text-sm outline-2 placeholder:text-gray-500"
+                    className="peer block w-full rounded-md border border-gray-200 py-[9px] pl-10 text-sm [outline-width:2px] placeholder:text-gray-500"
                     id="lastName"
                     type="text"
                     name="lastName"
@@ -76,7 +76,7 @@ export default function Page() {
                 </label>
                 <div className="relative">
                   <input
-                    className="peer block w-full rounded-md border border-gray-200 py-[9px] pl-10 text-sm outline-2 placeholder:text-gray-500"
+                    className="peer block w-full rounded-md border border-gray-200 py-[9px] pl-10 text-sm [outline-width:2px] placeholder:text-gray-500"
                     id="email"
                     type="email"
                     name="email"
@@ -104,7 +104,7 @@ export default function Page() {
                 </label>
                 <div className="relative">
                   <input
-                    className="peer block w-full rounded-md border border-gray-200 py-[9px] pl-10 text-sm outline-2 placeholder:text-gray-500"
+                    className="peer block w-full rounded-md border border-gray-200 py-[9px] pl-10 text-sm [outline-width:2px] placeholder:text-gray-500"
                     id="password"
                     type="password"
                     name="password"
